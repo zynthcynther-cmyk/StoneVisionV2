@@ -1,0 +1,13 @@
+name: StoneVision
+version: 1.0.0
+main: com.example.stone.StonePlugin
+api-version: "26.3"
+depend: [packetevents]
+commands:
+  stone:
+    description: Toggle stone vision for non-op players
+    usage: /stone <on/off>
+    permission: stonevision.use
+permissions:
+  stonevision.use:
+    default: op
